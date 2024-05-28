@@ -15,7 +15,7 @@ Explanation: Python's interpreter reads and executes this line of code directly,
 ### a = 10
 ### b = 20
 ### total = a + b
-###print(total)
+### print(total)
 
 Explanation: This Python code is easy to understand; it assigns values to variables, adds them, and prints the result.
 
